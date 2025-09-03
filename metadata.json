@@ -1,0 +1,6 @@
+{
+  "name": "Foto Edit",
+  "description": "Yapay zeka ile fotoğraflarınızı metin komutları kullanarak düzenleyin veya tek tıkla otomatik olarak iyileştirin.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
